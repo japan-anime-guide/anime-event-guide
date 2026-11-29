@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "series": [
     {
       "ip": "Solo Leveling",
@@ -2918,6 +2918,85 @@
         "img/kusuriyayk-3.jpg",
         "img/kusuriyayk-4.jpg",
         "img/kusuriyayk-5.jpg"
+      ],
+      "imgFit": "contain",
+      "imgPos": "center"
+    },
+    {
+      "id": "my-hero-academia-ichiban-kuji-her-story-2026",
+      "cities": [],
+      "nat": true,
+      "tips": [
+        "Walk-in to buy",
+        "¥850 per draw",
+        "Official Ichiban Kuji Shops only"
+      ],
+      "map": "Ichibankuji Official Shop",
+      "ip": "My Hero Academia",
+      "pal": "ev-db",
+      "type": "Store · Lottery",
+      "title": "Ichiban Kuji My Hero Academia: Their Story",
+      "jp": "一番くじ 僕のヒーローアカデミア -彼女たちの物語-",
+      "tagline": "Ochaco, Tsuyu, Toru, Nejire — and Toga in a field of flowers.",
+      "areas": [],
+      "city": "Official Ichiban Kuji Shops & Ichiban Kuji ONLINE",
+      "station": "Official Ichiban Kuji Shops (use the store finder on the official page)",
+      "start": "2026-11-30",
+      "end": null,
+      "dateText": "From Nov 30, 2026 (rolling release, while stocks last)",
+      "price": "¥850 per draw",
+      "free": false,
+      "overview": "A new Ichiban Kuji prize lottery focused on the women of My Hero Academia. Prizes A to D are MASTERLISE figures of Ochaco Uraraka, Tsuyu Asui, Toru Hagakure and Nejire Hado, and the Last One prize is a Himiko Toga figure on a flower-field base. It is sold from November 30, 2026 at official Ichiban Kuji Shops and on Ichiban Kuji ONLINE.",
+      "details": [
+        [
+          "Release",
+          "In stores from Mon Nov 30, 2026 (rolling release; dates can differ by store). Ichiban Kuji ONLINE from Nov 30, 11:00"
+        ],
+        [
+          "Price",
+          "¥850 per draw (tax incl.)"
+        ],
+        [
+          "Where to buy",
+          "Official Ichiban Kuji Shops and Ichiban Kuji ONLINE only (not convenience stores). Not every shop may carry it"
+        ],
+        [
+          "Prizes",
+          "A: Ochaco Uraraka MASTERLISE (approx. 22 cm); B: Tsuyu Asui MASTERLISE (approx. 21 cm); C: Toru Hagakure MASTERLISE (approx. 22 cm); D: Nejire Hado MASTERLISE (approx. 23 cm); E: Girls! Chokonokko mini figures (10 types, approx. 4.5 cm); F: canvas-style boards (A5); G: rubber charms (8 types); H: clear & die-cut sticker sets"
+        ],
+        [
+          "Last One prize",
+          "Himiko Toga MASTERLISE with flower-field base (approx. 23 cm; also the Double Chance prize, 50 winners)"
+        ],
+        [
+          "Double Chance",
+          "Campaign runs from release until the end of February 2027"
+        ]
+      ],
+      "nearby": "For more My Hero Academia, the HERO HOLICS cafe (Harajuku and HEP FIVE Osaka) is also on this guide.",
+      "links": [
+        [
+          "Official lottery page (Ichiban Kuji Club)",
+          "https://1kuji.com/products/myhero48"
+        ]
+      ],
+      "verified": "Nov 29, 2026",
+      "keywords": "my hero academia boku no hero ichiban kuji their story ochaco uraraka tsuyu asui toru hagakure nejire hado himiko toga masterlise figure lottery official shop",
+      "rank": {
+        "ipTier": "A",
+        "buzz": 2,
+        "buzzNote": "Ichiban Kuji official; Anime! Anime!, Inside Games, Toy People, Gamepedia Premium (Kyara Hobi)",
+        "access": "chain",
+        "pinned": false
+      },
+      "hero": "img/hero-mhagirls.jpg",
+      "heroPos": "center",
+      "imgs": [
+        "img/mhagirls-1.jpg",
+        "img/mhagirls-2.jpg",
+        "img/mhagirls-3.jpg",
+        "img/mhagirls-4.jpg",
+        "img/mhagirls-5.jpg"
       ],
       "imgFit": "contain",
       "imgPos": "center"
