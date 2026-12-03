@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "series": [
     {
       "ip": "Solo Leveling",
@@ -108,6 +108,10 @@
     },
     {
       "ip": "The Apothecary Diaries",
+      "tier": "A"
+    },
+    {
+      "ip": "Tokyo Ghoul",
       "tier": "A"
     }
   ],
@@ -396,109 +400,6 @@
       "imgPos": "center"
     },
     {
-      "id": "haikyu-school-festival-popup-marui",
-      "cities": [
-        "Tokyo",
-        "Osaka"
-      ],
-      "nat": false,
-      "tips": [
-        "Free entry",
-        "Lottery entry on Oct 23–24 (some hours)",
-        "Random bonus"
-      ],
-      "map": "Shinjuku Marui Annex",
-      "map2": [
-        "Osaka store",
-        "Namba Marui"
-      ],
-      "ip": "Haikyu!!",
-      "pal": "ev-haikyu",
-      "type": "Pop-up shop",
-      "title": "Haikyu!! School Festival Pop-Up Shop",
-      "jp": "ハイキュー!! わくわく文化祭 POP UP SHOP by Production I.G",
-      "tagline": "Festival mode: on.",
-      "areas": [
-        "Shinjuku",
-        "Namba"
-      ],
-      "city": "Tokyo + Osaka",
-      "station": "Shinjuku-sanchome Sta. (Exit C4) · 2 min walk / Namba Sta. · 1 min",
-      "start": "2026-10-23",
-      "end": "2026-11-29",
-      "dateText": "Tokyo Oct 23 – Nov 8; Osaka Nov 14 – 29, 2026",
-      "price": "Free entry",
-      "free": true,
-      "overview": "A Haikyu!! pop-up with new art of the characters enjoying a school festival: acrylic stands, badges, cards, fans, towels and a venue-only lottery. Every ¥2,200 spent gets a random postcard (9 designs), and there is a photo spot with standees. It opens in Shinjuku and then moves to Namba in Osaka.",
-      "details": [
-        [
-          "Tokyo venue",
-          "Shinjuku Marui Annex, 6F Calendarium 6 (Oct 23 – Nov 8)"
-        ],
-        [
-          "Address (JP)",
-          "〒160-0022 東京都新宿区新宿3-1-26 新宿マルイ アネックス 6階"
-        ],
-        [
-          "Hours (Tokyo)",
-          "Weekdays 11:00–19:00, weekends & holidays 10:30–19:00"
-        ],
-        [
-          "Osaka venue",
-          "Namba Marui, 5F Event Space (Nov 14 – 29), 11:00–19:00"
-        ],
-        [
-          "Address (JP)",
-          "大阪府大阪市中央区難波3-8-9 なんばマルイ 5階"
-        ],
-        [
-          "Entry",
-          "Free. On Oct 23 and 24, some morning-to-afternoon slots need a LINE lottery ticket (applications close Oct 6, 23:59 JST)"
-        ],
-        [
-          "Prices",
-          "Acrylic stands ¥1,980; random badges ¥550; acrylic charm keychains ¥1,200; venue lottery ¥880 per draw"
-        ],
-        [
-          "Later stops",
-          "Morera Gifu Dec 4 – 6; Smark Isesaki (Gunma) Dec 11 – 13"
-        ]
-      ],
-      "nearby": "Shinjuku Marui Annex is on Shinjuku-dori near Isetan; Shinjuku Gyoen garden is about 10 minutes on foot. In Osaka, Namba Marui faces Namba Station, a short walk from Dotonbori.",
-      "links": [
-        [
-          "Official event page (Marui)",
-          "https://www.0101.co.jp/405/info/index.html?contents_id=1156"
-        ],
-        [
-          "Entry info (Shinjuku Marui Annex)",
-          "https://www.0101.co.jp/005/event/detail.html?article_seq=144195&article_type=sto&hashtag=animeent"
-        ],
-        [
-          "Coverage",
-          "https://animeanime.jp/article/2026/10/03/103469.html"
-        ]
-      ],
-      "verified": "Oct 5, 2026",
-      "keywords": "haikyuu karasuno hinata kageyama oikawa iwaizumi atsumu osamu miya culture festival bunkasai production ig marui shinjuku namba popup",
-      "rank": {
-        "ipTier": "A",
-        "buzz": 1,
-        "access": "venue",
-        "buzzNote": "Anime! Anime!, Kyara Hobi; Marui official listing",
-        "pinned": false
-      },
-      "hero": "img/hero-hq2.jpg",
-      "heroPos": "center 30%",
-      "imgs": [
-        "img/hq2-1.jpg",
-        "img/hq2-2.jpg",
-        "img/hq2-3.jpg",
-        "img/hq2-4.jpg"
-      ],
-      "imgPos": "center"
-    },
-    {
       "id": "evangelion-30th-exhibition-hirakata-park",
       "cities": [
         "Osaka"
@@ -589,113 +490,6 @@
         "img/eva-3.jpg",
         "img/eva-4.jpg",
         "img/eva-5.jpg"
-      ],
-      "imgPos": "center"
-    },
-    {
-      "id": "chiikawa-pocket-popup-store-2026-autumn",
-      "cities": [
-        "Tokyo",
-        "Osaka",
-        "Fukuoka",
-        "Nagoya",
-        "Sendai"
-      ],
-      "nat": false,
-      "tips": [
-        "Spend ¥2,200 for a shopper bag",
-        "Stamp with any purchase",
-        "Purchase limits per item"
-      ],
-      "map": "Ikebukuro PARCO",
-      "map2": [
-        "Osaka store",
-        "Tennoji Mio"
-      ],
-      "ip": "Chiikawa",
-      "pal": "ev-madoka",
-      "type": "Pop-up shop",
-      "title": "Chiikawa Pocket Pop-Up Store (Lunchbox & Shops)",
-      "jp": "ちいかわぽけっと POP UP STORE（グッズ第4弾）",
-      "tagline": "Chiikawa packed into a lunchbox.",
-      "areas": [
-        "Ikebukuro",
-        "Tennoji"
-      ],
-      "city": "Tokyo + Osaka (also Sendai, Fukuoka, Nagoya)",
-      "station": "Ikebukuro Sta. (East Exit) · connected / Tennoji Sta. (JR) · connected",
-      "start": "2026-10-24",
-      "end": "2026-11-29",
-      "dateText": "Oct 24 – Nov 23, 2026 (Ikebukuro); Osaka Oct 30 – Nov 15",
-      "price": "Free entry; goods ¥330–¥3,630",
-      "free": true,
-      "overview": "Pop-up stores for the fourth goods line from the Chiikawa Pocket smartphone game, with lunchbox-themed mascots and shop-themed acrylic stands, towels, tote bags and T-shirts. They open in turn in Tokyo (Ikebukuro), Osaka (Tennoji), Sendai, Fukuoka and Nagoya. Every purchase gets an original stamp, and spending ¥2,200 or more gets a store-only shopper bag and a sticker.",
-      "details": [
-        [
-          "Tokyo",
-          "Ikebukuro PARCO main building 6F, 0% IKEBUKURO · Oct 24 – Nov 23 · 11:00–21:00"
-        ],
-        [
-          "Osaka",
-          "Tennoji Mio main building 6F, Mio Lab · Oct 30 – Nov 15 · 10:30–20:30"
-        ],
-        [
-          "Sendai",
-          "AEON Mall Sendai Kamisugi 1F, Amamiya Court · Nov 3 – Nov 23 · 10:00–21:00 (last day until 17:00)"
-        ],
-        [
-          "Fukuoka",
-          "Fukuoka PARCO main building B1F, Event Space · Nov 6 – Nov 23 · 10:00–20:30 (last day until 17:00)"
-        ],
-        [
-          "Nagoya",
-          "Nagoya PARCO west building 5F, Event Space · Nov 13 – Nov 29 · 10:00–20:00 (last day until 17:00)"
-        ],
-        [
-          "Goods",
-          "Lunchbox mascots ¥2,200 each (7 designs); random embroidered can badges ¥385; random acrylic stands ¥495; bath towels ¥3,025; large tote bags ¥3,630; T-shirts ¥3,630; stickers ¥330; clear files ¥440"
-        ],
-        [
-          "Bonuses",
-          "Original stamp with any purchase; store-only shopper bag and an in-game item sticker when you spend ¥2,200 or more (while supplies last)"
-        ],
-        [
-          "Entry",
-          "No entry rules announced yet; check the official page before you go"
-        ]
-      ],
-      "nearby": "Ikebukuro PARCO sits on top of Ikebukuro Station's East Exit, a short walk from Sunshine City and Otome Road. Tennoji Mio is the JR Tennoji station building, across from Abeno Harukas and Tennoji Park.",
-      "links": [
-        [
-          "Original press release",
-          "https://prtimes.jp/main/html/rd/p/000000046.000156996.html"
-        ],
-        [
-          "Official pop-up page",
-          "https://chiikawa-info.jp/p26/chiikawa_pocket042610/"
-        ],
-        [
-          "Coverage",
-          "https://www.appbank.net/2026/10/13/iphone-news/3130430.php"
-        ]
-      ],
-      "verified": "Oct 15, 2026",
-      "keywords": "chiikawa pocket chiipoke hachiware usagi momonga kurimanju rakko popup store ikebukuro parco tennoji mio sendai fukuoka nagoya lunchbox bento mascot",
-      "rank": {
-        "ipTier": "B",
-        "buzz": 1,
-        "access": "venue",
-        "buzzNote": "Applibot press release; AppBank coverage; Chiikawa official pop-up page",
-        "pinned": false
-      },
-      "hero": "img/hero-cpk.jpg",
-      "heroPos": "center",
-      "imgs": [
-        "img/cpk-1.jpg",
-        "img/cpk-2.jpg",
-        "img/cpk-3.jpg",
-        "img/cpk-4.jpg",
-        "img/cpk-5.jpg"
       ],
       "imgPos": "center"
     },
@@ -902,105 +696,6 @@
       ],
       "imgFit": "contain",
       "imgPos": "center"
-    },
-    {
-      "id": "my-hero-academia-umeda-sky-building-2026",
-      "cities": [
-        "Osaka"
-      ],
-      "nat": false,
-      "tips": [
-        "Collab ticket ¥2,800",
-        "Goods shop is free to enter",
-        "Open until 22:30"
-      ],
-      "map": "Umeda Sky Building",
-      "ip": "My Hero Academia",
-      "pal": "ev-db",
-      "type": "Observatory collab",
-      "title": "My Hero Academia × Umeda Sky Building Floating Garden Observatory",
-      "jp": "アニメ『僕のヒーローアカデミア』×梅田スカイビル 空中庭園展望台",
-      "tagline": "Heroes above Umeda.",
-      "areas": [
-        "Umeda"
-      ],
-      "city": "Osaka",
-      "station": "JR Osaka Sta. · 7 min walk / Osaka-umeda Sta. (Hankyu) · 9 min",
-      "start": "2026-10-30",
-      "end": "2026-11-30",
-      "dateText": "Oct 30 – Nov 30, 2026 · 9:30–22:30 (last entry 22:00)",
-      "price": "Collab ticket ¥2,800 (adults)",
-      "free": false,
-      "overview": "My Hero Academia takes over the Floating Garden Observatory at the Umeda Sky Building in Osaka from October 30 to November 30, 2026, with new artwork of Deku, Bakugo, Todoroki and classmates in winter outfits. A collab admission ticket includes two random stickers and a stamp-rally sheet, the 40F café serves themed drinks, and the 39F shop sells event-exclusive goods.",
-      "details": [
-        [
-          "Dates",
-          "Oct 30 – Nov 30, 2026; observatory 9:30–22:30 (last entry 22:00)"
-        ],
-        [
-          "Nov 8",
-          "Shorter hours for inspection: 9:30–19:00 (last entry 18:30); the 39F shop and 40F café close at 18:00"
-        ],
-        [
-          "Collab ticket",
-          "Observatory admission + 2 random stickers + stamp-rally sheet: adults (junior high and up) ¥2,800, children 4–12 ¥1,200. Online from Oct 16 (asoview), at the venue from Oct 30. Cash or credit card"
-        ],
-        [
-          "Stamp rally",
-          "Collect the stamps for a random glass magnet (6 designs), exchanged at the 39F ticket counter"
-        ],
-        [
-          "Collab drink",
-          "cafe SKY 40 (40F), ¥880, 10:00–22:00, with a random clear coaster (6 designs)"
-        ],
-        [
-          "Goods",
-          "UMEDA SKYBLDG GALLERY SHOP (39F, free-entry area), 10:00–22:00 — e.g. big acrylic stands ¥1,980, souvenir cookies ¥1,620; a random postcard for every ¥2,000 spent"
-        ],
-        [
-          "Address (JP)",
-          "大阪市北区大淀中1-1-88 梅田スカイビル"
-        ]
-      ],
-      "nearby": "The My Hero Academia café at BOX cafe&space HEP FIVE, also in Umeda, is on this guide too (until Dec 6).",
-      "links": [
-        [
-          "Official event page (AMNIBUS)",
-          "https://event.amnibus.com/heroaca-skybldg/"
-        ],
-        [
-          "Umeda Sky Building official site",
-          "https://www.skybldg.co.jp/"
-        ],
-        [
-          "Collab ticket (asoview)",
-          "https://www.asoview.com/channel/tickets/J1uJNuIbLa/"
-        ],
-        [
-          "Coverage (Anime! Anime!)",
-          "https://animeanime.jp/article/2026/10/17/103918.html"
-        ]
-      ],
-      "verified": "Oct 19, 2026",
-      "keywords": "mha boku no hero academia bnha deku izuku midoriya bakugo katsuki todoroki kirishima umeda sky building floating garden observatory kuchu teien osaka stamp rally collab drink",
-      "rank": {
-        "ipTier": "A",
-        "buzz": 2,
-        "buzzNote": "Anime! Anime!, Kyara Hobi, Have a Good Holiday; Umeda Sky Building official",
-        "access": "venue",
-        "pinned": false
-      },
-      "hero": "img/hero-mhasky.jpg",
-      "heroPos": "center",
-      "imgs": [
-        "img/mhasky-1.jpg",
-        "img/mhasky-2.jpg",
-        "img/mhasky-3.jpg",
-        "img/mhasky-4.jpg",
-        "img/mhasky-5.jpg"
-      ],
-      "imgPos": "center",
-      "imgFit": "contain"
     },
     {
       "id": "bleach-tybw-graniph-shikai",
@@ -2472,90 +2167,6 @@
       "imgFit": "contain"
     },
     {
-      "id": "chainsaw-man-plaza-reze-shibuya-loft-2026",
-      "cities": [
-        "Tokyo"
-      ],
-      "nat": false,
-      "tips": [
-        "Free entry from Nov 16",
-        "Clear card per ¥2,200",
-        "Kei Mochizuki collab goods"
-      ],
-      "map": "Shibuya Loft",
-      "ip": "Chainsaw Man",
-      "pal": "ev-lupin",
-      "type": "Pop-up shop",
-      "title": "CHAINSAW MAN PLAZA The Movie: Reze Arc in Shibuya Loft",
-      "jp": "CHAINSAW MAN PLAZA TheMovie:RezeArc in 渋谷ロフト",
-      "tagline": "Off-shot Reze Arc goods in Shibuya.",
-      "areas": [
-        "Shibuya"
-      ],
-      "city": "Tokyo",
-      "station": "Shibuya Sta. · 2 min walk",
-      "start": "2026-11-13",
-      "end": "2026-11-29",
-      "dateText": "Nov 13 – 29, 2026 (closes 18:00 on the last day)",
-      "price": "Free entry",
-      "free": true,
-      "overview": "A merchandise event for Chainsaw Man – The Movie: Reze Arc at Shibuya Loft, with goods using new \"-Abandoned:Chair- off shot\" art and collaboration goods designed by illustrator Kei Mochizuki. Large character panels and scene stills are on display. It runs until November 29, 2026.",
-      "details": [
-        [
-          "Venue",
-          "Shibuya Loft 6F, Art & Culture Floor, Forum A"
-        ],
-        [
-          "Address (JP)",
-          "東京都渋谷区宇田川町18-2 渋谷ロフト"
-        ],
-        [
-          "Hours",
-          "11:00–21:00 (18:00 on Nov 29), per Collabo-Cafe"
-        ],
-        [
-          "Entry",
-          "Nov 13–15 was lottery winners only. From Nov 16 free entry is planned, but entry may be limited or numbered tickets handed out when crowded (announced on Shibuya Loft's X)"
-        ],
-        [
-          "Bonus",
-          "1 random clear card (6 designs) per ¥2,200 spent; a shopping bag for ¥4,400+ in one purchase; while stocks last"
-        ],
-        [
-          "Note",
-          "One checkout per entry, no re-entry, some items have purchase limits. Goods prices were not listed on the official page"
-        ]
-      ],
-      "nearby": "The Chainsaw Man × graniph and × Crocs collections are also on this guide.",
-      "links": [
-        [
-          "Official event page (Shibuya Loft)",
-          "https://www.loft.co.jp/shop_list/info.php?shop_id=189&info_id=718439"
-        ],
-        [
-          "Coverage (Collabo-Cafe)",
-          "https://collabo-cafe.com/events/collabo/chainsawman-plaza-reze-offshot-shibuya-loft-2026/"
-        ]
-      ],
-      "verified": "Nov 17, 2026",
-      "keywords": "chainsaw man reze arc movie denji reze makima power aki kei mochizuki plaza shibuya loft popup goods",
-      "rank": {
-        "ipTier": "A",
-        "buzz": 1,
-        "buzzNote": "Shibuya Loft official; Collabo-Cafe, HASHOUT",
-        "access": "venue",
-        "pinned": false
-      },
-      "hero": "img/hero-csmplaza.jpg",
-      "heroPos": "center",
-      "imgs": [
-        "img/csmplaza-1.jpg",
-        "img/csmplaza-2.jpg"
-      ],
-      "imgPos": "center",
-      "imgFit": "contain"
-    },
-    {
       "id": "dragon-ball-ichiban-kuji-fantastic-adventure-3",
       "cities": [],
       "nat": true,
@@ -3000,6 +2611,162 @@
       ],
       "imgFit": "contain",
       "imgPos": "center"
+    },
+    {
+      "id": "tokyo-ghoul-popup-don-quijote-akihabara-2026",
+      "cities": [
+        "Tokyo"
+      ],
+      "nat": false,
+      "tips": [
+        "New art goods in Akihabara",
+        "Opens Dec 4, 10:00",
+        "Numbered tickets possible at launch"
+      ],
+      "map": "Don Quijote Akihabara",
+      "ip": "Tokyo Ghoul",
+      "pal": "ev-lupin",
+      "type": "Pop-up shop",
+      "title": "Tokyo Ghoul Pop-Up Shop at Don Quijote Akihabara",
+      "jp": "TVアニメ『東京喰種トーキョーグール』POP UP SHOP（ドン・キホーテ秋葉原店）",
+      "tagline": "Kaneki and friends take over Akihabara.",
+      "areas": [
+        "Akihabara"
+      ],
+      "city": "Akihabara, Tokyo",
+      "station": "Akihabara Sta. · 5 min walk",
+      "start": "2026-12-04",
+      "end": "2026-12-27",
+      "dateText": "Dec 4 – 27, 2026",
+      "price": "Goods from ¥550",
+      "free": false,
+      "overview": "A limited-time Tokyo Ghoul pop-up shop runs on the 5th floor of Don Quijote Akihabara from December 4 to 27, 2026. It sells original goods with newly drawn art of Ken Kaneki, Touka and Ayato Kirishima, Uta and Juzo Suzuya. The same goods are also sold on the organizer's online store.",
+      "details": [
+        [
+          "Dates",
+          "Dec 4 (sales start 10:00) – Dec 27, 2026. Opening hours follow Don Quijote Akihabara"
+        ],
+        [
+          "Venue",
+          "Don Quijote Akihabara, 5F"
+        ],
+        [
+          "Address (JP)",
+          "〒101-0021 東京都千代田区外神田4-3-3（ドン・キホーテ秋葉原店 5F）"
+        ],
+        [
+          "Goods",
+          "Trading can badges ¥550 each (6 kinds, random) or ¥3,300 for a full box; trading linked acrylic charms ¥660 each or ¥3,960 for a full box; also acrylic stands, keychains, T-shirts, stickers, clear files and more (see the official lineup for other prices)"
+        ],
+        [
+          "Crowds",
+          "Numbered tickets or entry limits may be used right after opening; purchase limits may apply. Stock is limited"
+        ],
+        [
+          "Online",
+          "Tohakusha Online Store, Dec 4, 10:00 – Jan 31, 2027"
+        ]
+      ],
+      "nearby": "Don Quijote Akihabara is in the middle of Akihabara's anime, game and electronics shopping area.",
+      "links": [
+        [
+          "Official pop-up page (Tohakusha)",
+          "https://store.tohakusha.com/pages/tokyoghoul"
+        ],
+        [
+          "Coverage (Kyara Hobi)",
+          "https://premium.gamepedia.jp/hobby/archives/300933"
+        ]
+      ],
+      "verified": "Dec 3, 2026",
+      "keywords": "tokyo ghoul kaneki touka ayato uta juzo suzuya pop up shop don quijote donki akihabara goods acrylic stand can badge",
+      "rank": {
+        "ipTier": "A",
+        "buzz": 1,
+        "buzzNote": "Tohakusha official pop-up page; Kyara Hobi (Gamepedia), Best Calendar, Koubo (press release)",
+        "access": "venue",
+        "pinned": false
+      }
+    },
+    {
+      "id": "attack-on-titan-sunshine-city-prince-hotel-christmas-2026",
+      "cities": [
+        "Tokyo"
+      ],
+      "nat": false,
+      "tips": [
+        "Hotel stay plan, book ahead",
+        "Guest-only photo spots",
+        "Levi's birthday Dec 25"
+      ],
+      "map": "Sunshine City Prince Hotel",
+      "ip": "Attack on Titan",
+      "pal": "ev-stone",
+      "type": "Hotel stay",
+      "title": "Attack on Titan × Sunshine City Prince Hotel: Christmas with the Titans",
+      "jp": "TVアニメ『進撃の巨人』×サンシャインシティプリンスホテル コラボレーションフォトスポットステイプラン",
+      "tagline": "Spend Christmas with the Titans in Ikebukuro.",
+      "areas": [
+        "Ikebukuro"
+      ],
+      "city": "Ikebukuro, Tokyo",
+      "station": "Higashi-Ikebukuro Sta. · 3 min walk / Ikebukuro Sta. · 8 min walk",
+      "start": "2026-12-01",
+      "end": "2026-12-25",
+      "dateText": "Dec 1 – 25, 2026",
+      "price": "From ¥23,440 per person (2 per room)",
+      "free": false,
+      "overview": "Sunshine City Prince Hotel in Ikebukuro offers an Attack on Titan collaboration stay plan from December 1 to 25, 2026, themed \"Christmas with the Titans\" with new art of Eren, Mikasa, Hange and Levi in festive suits. Plan guests get access to collaboration photo spots, original take-home bonuses and a collaboration Christmas cake. It is the hotel's fifth Attack on Titan collaboration.",
+      "details": [
+        [
+          "Plan",
+          "Collaboration Photo Spot Stay Plan, Dec 1–25, 2026. Rooms are regular rooms (no room decoration)"
+        ],
+        [
+          "Price",
+          "¥23,440 – ¥34,340 per person with 2 per room (varies by date and number of guests); includes room, cake, bonuses, tax and service charge. Accommodation tax (¥100–¥200 per person) may be added"
+        ],
+        [
+          "Photo spots",
+          "For plan guests only. Check-in day 15:00–22:00, check-out day 8:00–11:00. Includes a Levi birthday party scene, Santa Titans, a Rumbling display and a Wall face-in-hole panel"
+        ],
+        [
+          "Take-home bonuses",
+          "Framed acrylic stand set (4 kinds), card key holder and the collaboration hotel key card. Not sold separately"
+        ],
+        [
+          "Christmas cake",
+          "Served at Café & Dining Chef's Palette (1F) on your check-in day, 11:00–21:00 (L.O. 20:30), with a 4-badge set. Not sold separately"
+        ],
+        [
+          "Booking",
+          "Book on the hotel's official plan page (or by phone: 03-5954-2238, 10:00–17:00)"
+        ],
+        [
+          "Address (JP)",
+          "東京都豊島区東池袋3-1-5（サンシャインシティプリンスホテル）"
+        ]
+      ],
+      "nearby": "The hotel is part of the Sunshine City complex; Animate Ikebukuro is about a 7 min walk away.",
+      "links": [
+        [
+          "Official plan page (Sunshine City Prince Hotel)",
+          "https://www.princehotels.co.jp/sunshine/plan/contents/shingeki/"
+        ],
+        [
+          "Coverage (Essential Japan)",
+          "https://essential-japan.com/news/attack-on-titan-returns-for-christmas-2026-with-new-official-hotel-collab-starring-eren-mikasa-hange-and-levi/"
+        ]
+      ],
+      "verified": "Dec 3, 2026",
+      "keywords": "attack on titan shingeki no kyojin eren mikasa hange levi christmas hotel stay sunshine city prince hotel ikebukuro photo spot birthday",
+      "rank": {
+        "ipTier": "A",
+        "buzz": 1,
+        "buzzNote": "Sunshine City Prince Hotel official; Essential Japan, Best Calendar (press release)",
+        "access": "reserve",
+        "pinned": false
+      }
     }
   ],
   "essentials": [
