@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "series": [
     {
       "ip": "Solo Leveling",
@@ -1135,123 +1135,6 @@
         "img/jjkfin-3.jpg",
         "img/jjkfin-4.jpg",
         "img/jjkfin-5.jpg"
-      ],
-      "imgPos": "center",
-      "imgFit": "contain"
-    },
-    {
-      "id": "haikyu-and-gallery-winter-cafe-2026",
-      "cities": [
-        "Tokyo",
-        "Osaka",
-        "Nagoya",
-        "Fukuoka",
-        "Sendai"
-      ],
-      "nat": false,
-      "tips": [
-        "Seat booking ¥330 recommended",
-        "Bring passport (name check)",
-        "Goods for café guests only"
-      ],
-      "map": "and GALLERY Ikebukuro, LABI1 LIFE SELECT Ikebukuro 7F",
-      "map2": [
-        "Osaka café",
-        "and GALLERY Namba 1, OCAT 5F"
-      ],
-      "ip": "Haikyu!!",
-      "pal": "ev-haikyu",
-      "type": "Collab café",
-      "title": "Haikyu!! × and GALLERY Winter Café",
-      "jp": "アニメ「ハイキュー!!」× and GALLERY Collaboration Cafe",
-      "tagline": "Karasuno's walk home after practice.",
-      "areas": [
-        "Ikebukuro",
-        "Yurakucho",
-        "Namba"
-      ],
-      "city": "Tokyo + Osaka (also Nagoya, Fukuoka, Sendai)",
-      "station": "Ikebukuro Sta. (East Exit) · 1 min / Yurakucho Sta. · connected / JR Namba Sta. · 1 min",
-      "start": "2026-11-03",
-      "end": "2026-12-06",
-      "dateText": "Nov 3 – Dec 6, 2026",
-      "price": "Seat booking ¥330; dishes ¥1,200–¥1,600, drinks ¥850",
-      "free": false,
-      "overview": "A Haikyu!! collaboration café at six and GALLERY shops across Japan, built around new artwork of six Karasuno players in winter school uniforms walking home at dusk. Each of Hinata, Kageyama, Tsukishima, Sawamura, Sugawara and Azumane gets a themed dish and drink, and goods use the new artwork. Goods are sold only to café guests.",
-      "details": [
-        [
-          "Tokyo",
-          "and GALLERY Ikebukuro (LABI1 LIFE SELECT Ikebukuro 7F), 1 min from Ikebukuro Sta. East Exit; and GALLERY Bic Camera Yurakucho 7F, connected to Yurakucho Sta."
-        ],
-        [
-          "Address (JP)",
-          "東京都豊島区東池袋1丁目5-7 LABI1 LIFE SELECT池袋7F / 東京都千代田区有楽町1丁目11-1 ビックカメラ有楽町店 7F"
-        ],
-        [
-          "Osaka",
-          "and GALLERY Namba 1 (OCAT 5F), 1 min from JR Namba Sta. Closed Nov 18"
-        ],
-        [
-          "Address (JP)",
-          "大阪府大阪市浪速区湊町1-4-1 OCAT 5F"
-        ],
-        [
-          "Other cities",
-          "Nagoya 1 (Banshoji Bldg 1F, Osu; 5 min from Kamimaezu Sta.), Fukuoka (5 min from Yakuin Sta.), Sendai (3 min from Aobadori-Ichibancho Sta.; some reduced-hours days)"
-        ],
-        [
-          "Seating",
-          "70-minute slots from 11:00 (last slot 19:00). Seat booking ¥330 per person via TableCheck, until 10:00 the day before; booked guests get a random postcard. Walk-ins only when seats are free. No bookings on some days (incl. Nov 3–8); short hours (until 16:00) on Nov 12, 19 and 28"
-        ],
-        [
-          "Name check",
-          "The booking name must match your ID; a passport is accepted"
-        ],
-        [
-          "Menu",
-          "Dishes ¥1,200–¥1,600 (e.g. Kageyama's black pork curry ¥1,600); drinks ¥850, or ¥1,500 with a random drink charm. Random paper coaster with each themed item"
-        ],
-        [
-          "Goods",
-          "Random can badges ¥550; big acrylic stands ¥3,300; random mini acrylic stands ¥850; acrylic key chains ¥750; clear file ¥770; towel ¥1,320; random clear cards ¥660. One checkout per visit, per-item limits; random sticker per ¥3,000"
-        ],
-        [
-          "Payment",
-          "Cash, credit cards, transit IC cards, PayPay, iD, QUICPay (varies by shop)"
-        ]
-      ],
-      "nearby": "and GALLERY Ikebukuro is on the east side of Ikebukuro Station, a short walk from Sunshine City and Otome Road. The Yurakucho shop sits inside Bic Camera next to Ginza, and the Namba shop is in the OCAT bus terminal building near Den Den Town.",
-      "links": [
-        [
-          "Official café page",
-          "https://collabocafe.and-gallery.com/haikyu"
-        ],
-        [
-          "Official anime news",
-          "https://haikyu.jp/news/5931/"
-        ],
-        [
-          "Coverage",
-          "https://dengekionline.com/article/202610/90630"
-        ]
-      ],
-      "verified": "Oct 29, 2026",
-      "keywords": "haikyu haikyuu karasuno hinata shoyo kageyama tobio tsukishima kei sawamura daichi sugawara koshi azumane asahi collab cafe and gallery ikebukuro yurakucho namba ocat nagoya fukuoka sendai winter",
-      "rank": {
-        "ipTier": "A",
-        "buzz": 1,
-        "buzzNote": "and GALLERY official site; Dengeki Online, Real Sound",
-        "access": "reserve",
-        "pinned": false
-      },
-      "hero": "img/hero-hqag.jpg",
-      "heroPos": "center",
-      "imgs": [
-        "img/hqag-1.jpg",
-        "img/hqag-2.jpg",
-        "img/hqag-3.jpg",
-        "img/hqag-4.jpg",
-        "img/hqag-5.jpg"
       ],
       "imgPos": "center",
       "imgFit": "contain"
@@ -2764,6 +2647,181 @@
         "ipTier": "A",
         "buzz": 1,
         "buzzNote": "Sunshine City Prince Hotel official; Essential Japan, Best Calendar (press release)",
+        "access": "reserve",
+        "pinned": false
+      }
+    },
+    {
+      "id": "demon-slayer-marugame-seimen-2026",
+      "cities": [],
+      "nat": true,
+      "tips": [
+        "Order udon + a collab tempura",
+        "Free random bonus",
+        "Not on Dec 31"
+      ],
+      "map": "Marugame Seimen",
+      "ip": "Demon Slayer",
+      "pal": "ev-solo",
+      "type": "Food collab",
+      "title": "Demon Slayer × Marugame Seimen Udon Campaign",
+      "jp": "この一杯に、感覚を研ぎ澄ませ。丸亀製麺×鬼滅の刃コラボキャンペーン",
+      "tagline": "Total Concentration: Udon Breathing.",
+      "areas": [],
+      "city": "Marugame Seimen udon shops across Japan",
+      "station": "Any Marugame Seimen shop (not the Haneda Airport T1/T2 shops)",
+      "start": "2026-12-08",
+      "end": "2027-01-11",
+      "dateText": "Dec 8, 2026 – Jan 11, 2027 (not Dec 31)",
+      "price": "Collab tempura ¥320 each (prices may differ at some shops)",
+      "free": false,
+      "overview": "Marugame Seimen, the udon chain that makes its noodles fresh in every shop, runs a Demon Slayer campaign in two parts: Dec 8–21 and Dec 22 – Jan 11. Each part has three limited tempura themed on the characters (¥320 each), special Demon Slayer udon tickets with every bowl of udon, and a free random bonus when you buy one udon plus one collab tempura.",
+      "details": [
+        [
+          "Part 1 (Dec 8 – Dec 21)",
+          "Tanjiro's checkered-haori kakiage (Dec 8–21), Zenitsu's Thunderclap curry chicken tempura (Dec 8–14), Inosuke's black-sesame garlic chicken tempura (Dec 15–21). Bonus: random puffy sticker (6 designs)"
+        ],
+        [
+          "Part 2 (Dec 22 – Jan 11)",
+          "Nezuko's sakura-shrimp kakiage (Dec 22 – Jan 11), Giyu's aosa chicken tempura (Dec 22 – Jan 4), Shinobu's ume-shiso chicken tempura (Jan 5–11). Bonus: random acrylic key chain (5 designs, new art of the characters in Marugame uniforms)"
+        ],
+        [
+          "Price",
+          "Each collab tempura ¥320 (tax incl.); some shops may charge differently"
+        ],
+        [
+          "Udon tickets",
+          "One Demon Slayer udon ticket per bowl of udon (15 designs + 1 secret in each part, random). Not given for non-udon orders"
+        ],
+        [
+          "Bonus rule",
+          "Buy any 1 udon + 1 collab tempura to get the random bonus on the spot. While stocks last"
+        ],
+        [
+          "Receipt lottery",
+          "Collect stamps with receipts and enter online for a picture puzzle or a special bowl (Dec 8 – Jan 17, 23:59)"
+        ],
+        [
+          "Note",
+          "Dec 31 is outside the campaign. Not held at Komazawa Univ., Toyo Univ., Haneda Airport T1 and T2 shops; some shops may skip it temporarily"
+        ]
+      ],
+      "nearby": "Marugame Seimen has shops in most Japanese cities, including busy areas like Shinjuku, Shibuya and Namba; the official store finder lists them.",
+      "links": [
+        [
+          "Official campaign page",
+          "https://jp.marugame.com/campaign/kimetsu/"
+        ],
+        [
+          "Coverage (Walkerplus)",
+          "https://www.walkerplus.com/article/1462537/"
+        ]
+      ],
+      "verified": "Dec 7, 2026",
+      "keywords": "demon slayer kimetsu no yaiba tanjiro nezuko zenitsu inosuke giyu shinobu marugame seimen udon tempura kakiage food chain",
+      "rank": {
+        "ipTier": "S",
+        "buzz": 3,
+        "buzzNote": "Marugame Seimen official; Walkerplus, Famitsu, Dengeki Online, Anime! Anime!, Mynavi News, Gourmet Watch, Gamepedia",
+        "access": "chain",
+        "pinned": false
+      }
+    },
+    {
+      "id": "haikyu-ball-cafe-production-ig-2026",
+      "cities": [
+        "Tokyo",
+        "Osaka",
+        "Sendai"
+      ],
+      "nat": false,
+      "tips": [
+        "Seat booking ¥880",
+        "Coaster with each character drink",
+        "Random card per ¥2,200 of goods"
+      ],
+      "map": "BOX cafe&space Q Plaza Harajuku",
+      "map2": [
+        "Osaka café",
+        "KITTE Osaka"
+      ],
+      "ip": "Haikyu!!",
+      "pal": "ev-haikyu",
+      "type": "Collab café",
+      "title": "Haikyu!! Ball Café by Production I.G",
+      "jp": "ハイキュー!! ボールと一緒カフェ by Production I.G",
+      "tagline": "Off the court, never without a ball.",
+      "areas": [
+        "Harajuku",
+        "Umeda"
+      ],
+      "city": "Tokyo + Osaka (also Miyagi)",
+      "station": "Meiji-jingumae Sta. · 4 min walk / JR Osaka Sta. (West Gate) · connected",
+      "start": "2026-12-24",
+      "end": "2027-02-07",
+      "dateText": "Dec 24, 2026 – Feb 7, 2027",
+      "price": "Booking ¥880 (incl. ¥550 meal voucher); dishes ¥1,890, drinks ¥990",
+      "free": false,
+      "overview": "A Haikyu!! collaboration café by Production I.G, the studio behind the anime, at three venues in Tokyo, Osaka and Miyagi. New artwork shows Hinata, Kageyama, Oikawa, Kenma, Ushijima and Bokuto spending time off the court with a volleyball, and each of them gets a themed dish and drink. Bookings are first come, first served.",
+      "details": [
+        [
+          "Tokyo café",
+          "BOX cafe&space Q Plaza Harajuku, 3F"
+        ],
+        [
+          "Address (JP)",
+          "東京都渋谷区神宮前6丁目28番6号 キュープラザ原宿3F"
+        ],
+        [
+          "Osaka café",
+          "BOX cafe&space KITTE store 2, KITTE Osaka 6F"
+        ],
+        [
+          "Address (JP)",
+          "大阪府大阪市北区梅田三丁目2番2号 KITTE大阪6階"
+        ],
+        [
+          "Miyagi café",
+          "BALLER:S AEON Mall Shin-Rifu, South Bldg 2F (宮城県宮城郡利府町新中道3-1-1)"
+        ],
+        [
+          "Booking",
+          "First come, first served, open from Dec 4, 18:00 on the official café site. ¥880 per booking = ¥550 meal voucher + ¥330 system fee"
+        ],
+        [
+          "Menu",
+          "Character dishes ¥1,890 each (e.g. Hinata's teriyaki chicken steak, Kageyama's blueberry French toast, Bokuto's pistachio chocolate waffle); character drinks ¥990; side drinks ¥690"
+        ],
+        [
+          "Bonus",
+          "1 character coaster (6 designs) per character drink; 1 random clear card per ¥2,200 of café goods"
+        ],
+        [
+          "Goods",
+          "Can badges / stickers ¥605 (random), acrylic key chains ¥880 (random), acrylic stands ¥1,650, postcard set ¥990, A4 clear file ¥660, mejirushi charms ¥825 (random), drawstring bags ¥1,540. Also online at I.G Store from Dec 24, 12:00"
+        ]
+      ],
+      "nearby": "Q Plaza Harajuku is at the Harajuku/Omotesando crossing, a few minutes from Takeshita Street. KITTE Osaka is next to JR Osaka Station, close to Grand Front Osaka and Umeda's anime shops.",
+      "links": [
+        [
+          "Official café & booking site",
+          "https://haikyu-ball.ltr-online.com/"
+        ],
+        [
+          "Press release (Production I.G, PR TIMES)",
+          "https://prtimes.jp/main/html/rd/p/000000047.000026161.html"
+        ],
+        [
+          "Coverage (Anime! Anime!)",
+          "https://animeanime.jp/article/2026/12/01/105259.html"
+        ]
+      ],
+      "verified": "Dec 7, 2026",
+      "keywords": "haikyu haikyuu hinata shoyo kageyama tobio oikawa toru kozume kenma ushijima wakatoshi bokuto kotaro collab cafe production ig box cafe harajuku kitte osaka umeda sendai rifu",
+      "rank": {
+        "ipTier": "A",
+        "buzz": 3,
+        "buzzNote": "Production I.G press release; Anime! Anime!, Happyell, Gamepedia, Enjoy Tokyo, anime.eiga.com",
         "access": "reserve",
         "pinned": false
       }
