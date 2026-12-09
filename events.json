@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "series": [
     {
       "ip": "Solo Leveling",
@@ -2823,6 +2823,101 @@
         "buzz": 3,
         "buzzNote": "Production I.G press release; Anime! Anime!, Happyell, Gamepedia, Enjoy Tokyo, anime.eiga.com",
         "access": "reserve",
+        "pinned": false
+      }
+    },
+    {
+      "id": "rilakkuma-demon-slayer-popup-2027",
+      "cities": [
+        "Tokyo",
+        "Osaka",
+        "Fukuoka",
+        "Sapporo"
+      ],
+      "nat": false,
+      "tips": [
+        "Tours 4 cities",
+        "Lottery entry on some days (Tokyo)",
+        "Postcard per ¥3,000"
+      ],
+      "map": "Yurakucho Marui",
+      "ip": "Demon Slayer",
+      "pal": "ev-solo",
+      "type": "Pop-up shop",
+      "title": "Rilakkuma × Demon Slayer Pop-Up Shop",
+      "jp": "リラックマ×鬼滅の刃 POP UP SHOP",
+      "tagline": "The Demon Slayer Corps, but make it fluffy.",
+      "areas": [
+        "Yurakucho"
+      ],
+      "city": "Tokyo → Osaka → Fukuoka → Sapporo",
+      "station": "Tokyo: Yurakucho Sta. (JR) · about 50 m from the Central Exit (Yurakucho Marui)",
+      "start": "2027-01-09",
+      "end": "2027-04-18",
+      "dateText": "Tokyo Jan 9 – 24, 2027; then Osaka, Fukuoka and Sapporo until Apr 18, 2027",
+      "price": "¥400 – ¥4,000",
+      "free": false,
+      "overview": "San-X's Rilakkuma and the Demon Slayer anime team up, with new art by ufotable pairing Rilakkuma and friends with Tanjiro, Nezuko, Zenitsu, Inosuke, Rengoku, Tengen, Giyu and Shinobu. A pop-up shop selling the collab goods opens at Yurakucho Marui in Tokyo on January 9, 2027, then tours Osaka, Fukuoka and Sapporo.",
+      "details": [
+        [
+          "Tokyo",
+          "Yurakucho Marui 8F SPACE3, Jan 9 – 24, 2027, 11:00–19:00"
+        ],
+        [
+          "Osaka",
+          "LUCUA South 11F SUKI PLACE, Feb 19 – 28, 2027, 11:00–19:00"
+        ],
+        [
+          "Fukuoka",
+          "Hakata Marui 5F event space, Mar 20 – 28, 2027, 10:00–19:00"
+        ],
+        [
+          "Sapporo",
+          "animate Sapporo, Apr 3 – 18, 2027, 11:00–20:00"
+        ],
+        [
+          "Entry (Tokyo)",
+          "Jan 9–11: all day by advance lottery only (via LINE). Jan 12–24: lottery for the 11:10–12:30 slots, free entry planned after that. Entry limits or numbered tickets possible when busy"
+        ],
+        [
+          "Prices",
+          "Hanging plush (8 designs) ¥2,900 each; acrylic stands ¥1,500; random square badges ¥500 (box ¥4,000); random cards ¥400; tote bag ¥3,000; eco bag ¥2,200 (tax incl.). Purchase limits per payment"
+        ],
+        [
+          "Bonus",
+          "1 random postcard (8 designs) for every ¥3,000 spent at the venue; while stocks last"
+        ],
+        [
+          "Address (JP)",
+          "東京都千代田区有楽町2-7-1 有楽町マルイ 8F"
+        ],
+        [
+          "Note",
+          "Entry details for Osaka, Fukuoka and Sapporo will be announced later. Mail order planned after the tour"
+        ]
+      ],
+      "nearby": "Yurakucho Marui is right outside JR Yurakucho Station, a short walk from Ginza.",
+      "links": [
+        [
+          "Official site (Rilakkuma × Demon Slayer)",
+          "https://rilakkuma-anime.com/rilakkuma-kimetsu/"
+        ],
+        [
+          "Official announcement (San-X, PR TIMES)",
+          "https://prtimes.jp/main/html/rd/p/000001012.000018631.html"
+        ],
+        [
+          "Coverage (Anime! Anime!)",
+          "https://animeanime.jp/article/2026/12/06/105395.html"
+        ]
+      ],
+      "verified": "Dec 9, 2026",
+      "keywords": "demon slayer kimetsu no yaiba rilakkuma korilakkuma kiiroitori san-x tanjiro nezuko zenitsu inosuke rengoku tengen giyu shinobu yurakucho marui lucua hakata animate sapporo popup plush",
+      "rank": {
+        "ipTier": "S",
+        "buzz": 1,
+        "buzzNote": "San-X press release (PR TIMES) and official site; Anime! Anime!, Kyara Hobi (Gamepedia)",
+        "access": "venue",
         "pinned": false
       }
     }
