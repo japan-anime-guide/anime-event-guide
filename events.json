@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "series": [
     {
       "ip": "Solo Leveling",
@@ -2918,6 +2918,150 @@
         "buzz": 1,
         "buzzNote": "San-X press release (PR TIMES) and official site; Anime! Anime!, Kyara Hobi (Gamepedia)",
         "access": "venue",
+        "pinned": false
+      }
+    },
+    {
+      "id": "demon-slayer-ichiban-kuji-sibling-demons-2026",
+      "cities": [],
+      "nat": true,
+      "tips": [
+        "Walk-in to buy",
+        "¥850 per draw",
+        "Official Ichiban Kuji Shops only"
+      ],
+      "map": "Ichibankuji Official Shop",
+      "ip": "Demon Slayer",
+      "pal": "ev-solo",
+      "type": "Store · Lottery",
+      "title": "Ichiban Kuji Demon Slayer: The Sibling Demons",
+      "jp": "一番くじ 鬼滅の刃 ～兄妹の鬼～",
+      "tagline": "Tengen goes flamboyant — and Daki & Gyutaro join the line-up.",
+      "areas": [],
+      "city": "Official Ichiban Kuji Shops & Ichiban Kuji ONLINE",
+      "station": "Official Ichiban Kuji Shops (use the store finder on the official page)",
+      "start": "2026-12-21",
+      "end": null,
+      "dateText": "From Dec 21, 2026 (rolling release, while stocks last)",
+      "price": "¥850 per draw",
+      "free": false,
+      "overview": "A new Ichiban Kuji prize lottery themed on the Entertainment District arc of Demon Slayer. Prize A is a MASTERLISE figure of Sound Hashira Tengen Uzui, prize B is Gyutaro, and the Last One prize is Daki. It is sold from December 21, 2026 at official Ichiban Kuji Shops and on Ichiban Kuji ONLINE.",
+      "details": [
+        [
+          "Release",
+          "In stores from Mon Dec 21, 2026 (rolling release; dates can differ by store). Ichiban Kuji ONLINE from Dec 21, 13:00"
+        ],
+        [
+          "Price",
+          "¥850 per draw (tax incl.)"
+        ],
+        [
+          "Where to buy",
+          "Official Ichiban Kuji Shops and Ichiban Kuji ONLINE only (not convenience stores). Not every shop may carry it; ends when sold out"
+        ],
+        [
+          "Prizes",
+          "A: Tengen Uzui MASTERLISE (approx. 26 cm); B: Gyutaro MASTERLISE (approx. 19 cm); C: Chokonokko mini figures (7 types incl. Tanjiro, Zenitsu and Inosuke in disguise, Tengen, Daki, Gyutaro; approx. 4.5 cm); D: big metallic sheet of Muzan and the Upper Moons (B3); E: Kyun-Chara acrylic charms, Demon Slayer Corps ver. (11 types); F: Kyun-Chara acrylic charms, demon ver. (10 types); G: visual posters (A3, 8 to choose from)"
+        ],
+        [
+          "Last One prize",
+          "Daki MASTERLISE (approx. 24 cm)"
+        ],
+        [
+          "Double Chance",
+          "A + B + Last One prize set (50 winners). Runs from release until the end of March 2027"
+        ]
+      ],
+      "nearby": "For more Demon Slayer, the Marugame Seimen udon campaign and the Tokaido station shops collab are also on this guide.",
+      "links": [
+        [
+          "Official lottery page (Ichiban Kuji Club)",
+          "https://1kuji.com/products/kimetsu31"
+        ],
+        [
+          "Coverage (Anime! Anime!)",
+          "https://animeanime.jp/article/2026/12/06/105390.html"
+        ]
+      ],
+      "verified": "Dec 11, 2026",
+      "keywords": "demon slayer kimetsu no yaiba ichiban kuji sibling demons entertainment district tengen uzui daki gyutaro tanjiro zenitsu inosuke masterlise figure lottery official shop",
+      "rank": {
+        "ipTier": "S",
+        "buzz": 2,
+        "buzzNote": "Ichiban Kuji official; Anime! Anime!, Gamepedia Premium (Kyara Hobi), Toy People",
+        "access": "chain",
+        "pinned": false
+      }
+    },
+    {
+      "id": "haikyu-happy-kuji-2026",
+      "cities": [],
+      "nat": true,
+      "tips": [
+        "Walk-in to buy",
+        "¥850.30 per draw",
+        "7-Eleven & Ito-Yokado"
+      ],
+      "map": "7-Eleven",
+      "ip": "Haikyu!!",
+      "pal": "ev-haikyu",
+      "type": "Store · Lottery",
+      "title": "Happy Kuji Haikyu!! 2026",
+      "jp": "Happyくじ「ハイキュー!!」2026",
+      "tagline": "Spring Nationals plays, frozen in figure form.",
+      "areas": [],
+      "city": "7-Eleven, Ito-Yokado and Youme Town stores across Japan",
+      "station": "Participating 7-Eleven, Ito-Yokado and Youme Town stores (use the store finder on the official page)",
+      "start": "2026-12-26",
+      "end": null,
+      "dateText": "From Dec 26, 2026 (while stocks last)",
+      "price": "¥850.30 per draw",
+      "free": false,
+      "overview": "Happy Kuji is a prize lottery sold at 7-Eleven and other stores, where every draw wins something. This Haikyu!! edition has figures of Hinata, Tsukishima and the Miya twins from the Spring Nationals, plus goods with new art of the players asleep in their school banners. It goes on sale on December 26, 2026.",
+      "details": [
+        [
+          "Release",
+          "From Sat Dec 26, 2026 (dates can differ by store)"
+        ],
+        [
+          "Price",
+          "¥850.30 per draw (tax incl.)"
+        ],
+        [
+          "Where to buy",
+          "7-Eleven, Ito-Yokado and Youme Town. Not every store carries it"
+        ],
+        [
+          "Prizes",
+          "A: Shoyo Hinata figure (approx. 20 cm); B: Kei Tsukishima figure (approx. 26 cm); C: Atsumu Miya figure (approx. 26 cm); D: Osamu Miya figure (approx. 28 cm); E: school-banner blankets (Karasuno / Nekoma); F: Shinsuke Kita daily calendar; G: Atsumu acrylic phone stand; H–L: card holders, postcard books, acrylic stands, banner rubber stands, sticker sets"
+        ],
+        [
+          "Last prize",
+          "Tetsuro Kuroo & Kenma Kozume figure set (approx. 30 cm)"
+        ],
+        [
+          "Happy Challenge",
+          "Extra chance to win prize A until Feb 12, 2027, 23:59"
+        ]
+      ],
+      "nearby": "For more Haikyu!!, the Challengers exhibition in Roppongi Hills and the Ball Café are also on this guide.",
+      "links": [
+        [
+          "Official lottery page (Happy Kuji)",
+          "https://www.h-kuji.com/goods/haikyu2026/"
+        ],
+        [
+          "Coverage (Anime! Anime!)",
+          "https://animeanime.jp/article/2026/12/03/105323.html"
+        ]
+      ],
+      "verified": "Dec 11, 2026",
+      "keywords": "haikyu happy kuji 7-eleven seven eleven ito-yokado hinata tsukishima atsumu osamu miya kuroo kenma figure lottery convenience store",
+      "rank": {
+        "ipTier": "A",
+        "buzz": 1,
+        "buzzNote": "Happy Kuji official; Anime! Anime!, Gamepedia Premium (Kyara Hobi)",
+        "access": "chain",
         "pinned": false
       }
     }
