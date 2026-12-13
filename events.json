@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "series": [
     {
       "ip": "Solo Leveling",
@@ -3064,6 +3064,192 @@
         "access": "chain",
         "pinned": false
       }
+    },
+    {
+      "id": "tokyo-revengers-popup-shibuya109-2026",
+      "cities": [
+        "Tokyo",
+        "Osaka"
+      ],
+      "nat": false,
+      "tips": [
+        "Walk-in shop (WALLMA)",
+        "Bromide per ¥3,000",
+        "Per-purchase limits"
+      ],
+      "map": "SHIBUYA109 Shibuya",
+      "ip": "Tokyo Revengers",
+      "pal": "ev-lupin",
+      "type": "Pop-up shop",
+      "title": "Tokyo Revengers POP UP STORE in SHIBUYA109",
+      "jp": "TVアニメ『東京リベンジャーズ』POP UP STORE in SHIBUYA109",
+      "tagline": "Toman in the apparel you can actually buy.",
+      "areas": [
+        "Shibuya",
+        "Tennoji"
+      ],
+      "city": "Tokyo (SHIBUYA109 Shibuya) + Osaka (SHIBUYA109 Abeno)",
+      "station": "Shibuya Sta. (Hachiko Exit) · 3 min walk / Tennoji Sta. · 2 min walk (Abeno Q's Mall)",
+      "start": "2026-12-18",
+      "end": "2026-12-31",
+      "dateText": "Dec 18 – Dec 31, 2026",
+      "price": "Goods ¥550 – ¥12,100",
+      "free": false,
+      "overview": "A Tokyo Revengers pop-up store at the WALLMA shops in SHIBUYA109 Shibuya and SHIBUYA109 Abeno, Osaka, from December 18 to 31, 2026. New art shows eight characters wearing the collab apparel sold at the store, including a T-shirt and two hoodies. Eleven items are on sale, with a bonus bromide for every ¥3,000 spent.",
+      "details": [
+        [
+          "Dates",
+          "Fri Dec 18 – Thu Dec 31, 2026 (opening hours not stated in the announcement; check WALLMA's X)"
+        ],
+        [
+          "Tokyo",
+          "SHIBUYA109 Shibuya 8F, WALLMA · Shibuya Sta. Hachiko Exit about 3 min walk"
+        ],
+        [
+          "Address (JP)",
+          "東京都渋谷区道玄坂2-29-1 SHIBUYA109渋谷店 8F"
+        ],
+        [
+          "Osaka",
+          "SHIBUYA109 Abeno (Abeno Q's Mall 2F), WALLMA · Tennoji Sta. about 2 min walk to Abeno Q's Mall"
+        ],
+        [
+          "Apparel",
+          "Big-silhouette T-shirt (Kanto Manji Gang) ¥6,050; hoodies (Brahman / Rokuhara Tandai) ¥12,100 each"
+        ],
+        [
+          "Goods",
+          "Acrylic stands ¥1,870 (8 kinds); A5 acrylic panel ¥3,300; B2 tapestry ¥3,850; tote bag ¥2,750; sticker set ¥1,650; blind metallic badges ¥660, mini shikishi ¥550, acrylic keychains ¥990"
+        ],
+        [
+          "Bonus",
+          "One random bromide (8 kinds) for every ¥3,000 spent, while supplies last"
+        ],
+        [
+          "Note",
+          "Per-purchase limits apply; numbered tickets may be handed out when crowded (WALLMA)"
+        ]
+      ],
+      "nearby": "SHIBUYA109 faces Shibuya Scramble Crossing. In Osaka, Abeno Q's Mall is next to Tennoji Station and Abeno Harukas. Tokyo Revengers × ROUND1 is also on this guide.",
+      "links": [
+        [
+          "Official announcement (WALLMA SHIBUYA109 on X)",
+          "https://x.com/wallma_store"
+        ],
+        [
+          "SHIBUYA109 access",
+          "https://shibuya109.jp/access/"
+        ],
+        [
+          "Coverage (Nijimen)",
+          "https://nijimen.kusuguru.co.jp/topics/676473"
+        ],
+        [
+          "Coverage (Collabo-Cafe)",
+          "https://collabo-cafe.com/events/collabo/tokyo-revengers-collabo-apparel-popup-shibuya109-2026"
+        ]
+      ],
+      "verified": "Dec 13, 2026",
+      "keywords": "tokyo revengers toman takemichi mikey draken baji chifuyu shibuya109 wallma abeno tennoji popup apparel hoodie t-shirt shibuya osaka goods",
+      "rank": {
+        "ipTier": "B",
+        "buzz": 2,
+        "buzzNote": "WALLMA SHIBUYA109 official X; Nijimen, Collabo-Cafe, Niconico News, Yomimono",
+        "access": "venue",
+        "pinned": false
+      },
+      "hero": "img/hero-tokyorev-109.jpg",
+      "heroPos": "center",
+      "imgs": [
+        "img/tokyorev-109-1.jpg",
+        "img/tokyorev-109-2.jpg",
+        "img/tokyorev-109-3.jpg"
+      ],
+      "imgPos": "center",
+      "imgFit": "contain"
+    },
+    {
+      "id": "chiikawa-anymy-kuji-winter-2026",
+      "cities": [],
+      "nat": true,
+      "tips": [
+        "Walk-in to buy",
+        "¥950.40 per draw",
+        "7-Eleven & Ito-Yokado"
+      ],
+      "map": "7-Eleven",
+      "ip": "Chiikawa",
+      "pal": "ev-madoka",
+      "type": "Store · Lottery",
+      "title": "Anymy Kuji Chiikawa (Winter 2026)",
+      "jp": "エニマイくじ ちいかわ",
+      "tagline": "Kotatsu, mandarins and a humidifier elephant.",
+      "areas": [],
+      "city": "7-Eleven and Ito-Yokado stores across Japan",
+      "station": "Participating 7-Eleven and Ito-Yokado stores (not every store carries it)",
+      "start": "2026-12-12",
+      "end": null,
+      "dateText": "From Dec 12, 2026 (while stocks last)",
+      "price": "¥950.40 per draw",
+      "free": false,
+      "overview": "Anymy Kuji is a prize lottery where every draw wins something. This winter Chiikawa edition, sold at 7-Eleven and Ito-Yokado stores from December 12, 2026, includes a kotatsu diorama figure, an elephant humidifier, plushies holding mandarins, mascots, blankets, pouches and canisters. The last prize is a pendulum wall clock.",
+      "details": [
+        [
+          "Release",
+          "From Sat Dec 12, 2026 (timing can differ by store; ends when prizes run out)"
+        ],
+        [
+          "Price",
+          "¥950.40 per draw (tax incl.)"
+        ],
+        [
+          "Where to buy",
+          "7-Eleven and Ito-Yokado stores in Japan. Not every store carries it"
+        ],
+        [
+          "Prizes",
+          "Kotatsu diorama figure; elephant portable humidifier; plushies (Chiikawa, Hachiware, Usagi); mascots (8 kinds); blankets (2); pouches (8); canisters (4)"
+        ],
+        [
+          "Last prize",
+          "Pendulum wall clock (1 kind)"
+        ],
+        [
+          "Anymy Chance",
+          "Enter with your kuji ticket to win a Chiikawa, Hachiware and Usagi plush set (100 winners)"
+        ]
+      ],
+      "nearby": "For more Chiikawa, the Chiikawa Clinic goods and Chiikawa Land shops are also on this guide.",
+      "links": [
+        [
+          "Press release (Leggs, via Game*Spark)",
+          "https://www.gamespark.jp/release/prtimes/20261124/330412.html"
+        ],
+        [
+          "Coverage (Inside Games)",
+          "https://www.inside-games.jp/article/2026/12/11/192485.html"
+        ]
+      ],
+      "verified": "Dec 13, 2026",
+      "keywords": "chiikawa hachiware usagi momonga anymy kuji 7-eleven seven eleven ito-yokado kotatsu humidifier plush lottery convenience store winter",
+      "rank": {
+        "ipTier": "B",
+        "buzz": 1,
+        "buzzNote": "Leggs press release (PR TIMES); Inside Games, Game*Spark, Anime! Anime!",
+        "access": "chain",
+        "pinned": false
+      },
+      "hero": "img/hero-chiikawa-anymy.jpg",
+      "heroPos": "center",
+      "imgs": [
+        "img/chiikawa-anymy-1.jpg",
+        "img/chiikawa-anymy-2.jpg",
+        "img/chiikawa-anymy-3.jpg",
+        "img/chiikawa-anymy-4.jpg",
+        "img/chiikawa-anymy-5.jpg"
+      ],
+      "imgPos": "center",
+      "imgFit": "contain"
     }
   ],
   "essentials": [
